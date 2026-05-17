@@ -8,7 +8,7 @@ import (
 	"github.com/nchernov/highload/internal/model"
 )
 
-// ComputeStatsNaive - baseline: allocates on every call, sort.Slice with closure.
+// ComputeStatsNaive — baseline: allocates on every call, sort.Slice with closure.
 func ComputeStatsNaive(req model.StatsRequest) model.StatsResponse {
 	if len(req.Numbers) == 0 {
 		return model.StatsResponse{}

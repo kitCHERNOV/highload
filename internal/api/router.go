@@ -10,6 +10,7 @@ func NewRouter() http.Handler {
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("/api/v1/stats", h.HandleStats)
+	mux.HandleFunc("/api/v1/stats/naive", h.HandleStatsNaive)
 
 	// pprof endpoints mounted automatically via blank import
 	mux.Handle("/debug/pprof/", http.DefaultServeMux)
